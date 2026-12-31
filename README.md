@@ -38,13 +38,20 @@
   <img aling="center" alt="Typescript" width="40" height="40" src="https://cdn-icons-png.flaticon.com/512/5968/5968381.png" >
   <img aling="center" alt="PostgreSQL" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" >
   <img aling="center" alt="flutter" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg">
-  <img aling="center" alt="dart" width="40" height="40" src="https://img.uxwing.com/wp-content/themes/uxwing/download/brands-social-media/dart-programming-language-icon.png">
   <img aling="center" alt="python" width="40" height="40" src="https://www.svgrepo.com/show/374016/python.svg">
 </div>
   
 <div> 
   
-   ![snake gif](https://github.com/ed-cavalcanti/ed-cavalcanti/blob/output/github-contribution-grid-snake.svg)
+   <picture>
+      <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/scamanderr/scamanderr/output/github-contribution-grid-snake-dark.svg"
+      />
+      <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/scamanderr/scamanderr/output/github-contribution-grid-snake.svg" />
+      <img alt="github-snake"
+      src="https://raw.githubusercontent.com/scamanderr/scamanderr/output/github-contribution-grid-snake.svg" />
+    </picture>
   
 </div>
   
