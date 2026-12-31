@@ -41,18 +41,12 @@
   <img aling="center" alt="python" width="40" height="40" src="https://www.svgrepo.com/show/374016/python.svg">
 </div>
   
-<div> 
-  
-   <picture>
-      <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/scamanderr/scamanderr/output/github-contribution-grid-snake-dark.svg"
-      />
-      <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/scamanderr/scamanderr/output/github-contribution-grid-snake.svg" />
-      <img alt="github-snake"
-      src="https://raw.githubusercontent.com/scamanderr/scamanderr/output/github-contribution-grid-snake.svg" />
-    </picture>
-  
+<div>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/scamanderr/scamanderr/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/scamanderr/scamanderr/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/scamanderr/scamanderr/output/github-contribution-grid-snake.svg" />
+  </picture>
 </div>
   
   

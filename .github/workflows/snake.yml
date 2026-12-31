@@ -1,42 +1,44 @@
-    # Nome da Actions:
-    name: Snake Game
+# Nome da Action:
+name: Snake Game
 
-    # Controlador do tempo que será feita a atualização dos arquivos.
-    on:
-      schedule:
-        # Será atualizado a cada 5 horas.
-        - cron: "0 */5 * * *"
+# Controlador do tempo que será feita a atualização dos arquivos.
+on:
+  schedule:
+    # Será atualizado a cada 5 horas.
+    - cron: "0 */5 * * *"
 
-      # Permite executar manualmente na aba Actions.
-      workflow_dispatch:
+  # Permite executar manualmente na aba Actions.
+  workflow_dispatch:
 
-    # Regras
-    jobs:
-      build:
-        permissions:
-          contents: write
-        runs-on: ubuntu-latest
-        steps:
-          - uses: actions/checkout@v4
+  # Executa ao atualizar a branch main.
+  push:
+    branches:
+      - main
 
-          # Gera os arquivos da cobrinha (SVG e GIF)
-          - uses: Platane/snk@v3
-            id: snake-gif
-            with:
-              github_user_name: ${{ github.repository_owner }}
-              outputs: |
-                dist/github-contribution-grid-snake.gif
-                dist/github-contribution-grid-snake.svg
-            env:
-              GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+# Regras
+jobs:
+  build:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
 
-          # Envia a pasta dist para a branch output
-           - uses: Platane/snk@v3
-            id: snake-gif
-            with:
-              github_user_name: ${{ github.repository_owner }}
-              outputs: |
-                dist/github-contribution-grid-snake.gif?palette=github-dark&color_background=#0d1117
-                dist/github-contribution-grid-snake.svg?palette=github-dark
-            env:
-              GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # Gera os arquivos da cobrinha (modo claro e modo escuro)
+      - uses: Platane/snk/svg-only@v3
+        id: snake-gif
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # Envia a pasta dist para a branch output
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
