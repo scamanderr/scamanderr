@@ -8,17 +8,15 @@
 
 <div>
   <picture>
-<source 
-  srcset="https://github-readme-stats.vercel.app/api?username=ed-cavalcanti&show_icons=true&theme=onedark"
-  media="(prefers-color-scheme: dark)"
-/>
-<source
-  srcset="https://github-readme-stats.vercel.app/api?username=ed-cavalcanti&show_icons=true"
-  media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-/>
-<img src="https://github-readme-stats.vercel.app/api?username=ed-cavalcanti&show_icons=true" align="center" height="150px" />
-</picture>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ed-cavalcanti&layout=compact&theme=onedark" align="center" height="150px"/>
+    <source srcset="https://raw.githubusercontent.com/scamanderr/scamanderr/output/github-stats-dark.svg" media="(prefers-color-scheme: dark)" />
+    <source srcset="https://raw.githubusercontent.com/scamanderr/scamanderr/output/github-stats-light.svg" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
+    <img src="https://raw.githubusercontent.com/scamanderr/scamanderr/output/github-stats-light.svg" align="center" height="150px" />
+  </picture>
+  <picture>
+    <source srcset="https://raw.githubusercontent.com/scamanderr/scamanderr/output/top-langs-dark.svg" media="(prefers-color-scheme: dark)" />
+    <source srcset="https://raw.githubusercontent.com/scamanderr/scamanderr/output/top-langs-light.svg" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
+    <img src="https://raw.githubusercontent.com/scamanderr/scamanderr/output/top-langs-dark.svg" align="center" height="150px" />
+  </picture>
 </div>
   
 ### Principais tecnologias:
